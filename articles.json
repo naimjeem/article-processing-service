@@ -1,0 +1,16 @@
+{
+    "articles": [
+        {
+            "id": "a1",
+            "content": "Node.js is an open-source, cross-platform JavaScript runtime environment that executes JavaScript code outside a web browser. Node.js lets developers use JavaScript to write command line tools and for server-side scripting running scripts server-side to produce dynamic web page content before the page is sent to the user's web browser."
+        },
+        {
+            "id": "a2",
+            "content": "Design patterns are standard solutions to common problems in software design. They are like blueprints that you can customize to solve a particular design problem in your code."
+        },
+        {
+            "id": "a3",
+            "content": "A Promise is a proxy for a value not necessarily known when the promise is created. It allows you to associate handlers with an asynchronous action's eventual success value or failure reason."
+        }
+    ]
+}
